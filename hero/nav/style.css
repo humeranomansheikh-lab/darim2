@@ -1,0 +1,19 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    display: flex;
+    background-color: skyblue;
+    justify-content: space-between;
+}
+
+
+
+
+
+.logo img{
+    width: 5opx;
+    height: 50px;
+}
